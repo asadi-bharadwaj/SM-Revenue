@@ -10,4 +10,5 @@ public class SubscriptionRevenueApplication {
 		SpringApplication.run(SubscriptionRevenueApplication.class, args);
 	}
 
+
 }
